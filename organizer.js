@@ -28,7 +28,7 @@ async function organizeFiles(mainFolderPath) {
       console.log(`${file} moved to ${extension}/`);
     }
 
-    console.log("Files organized successfully");
+    console.log("Files has organised successfully");
   } catch (error) {
     console.log("Error:", error.message);
   }
